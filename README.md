@@ -37,7 +37,7 @@ Old links still work: slot pages redirect to `/#everyday`, `/#workout`, `/#clean
 |---|---|---|---|
 | 1. Everyday | `#everyday` | New Balance Made in USA 990v7, Kool Gray / Calcium / Light Arctic Grey, U990GR7, $199.99 at New Balance | `assets/gallery/everyday/` (6 angles, top-down is `02-top.jpg`) |
 | 2. Workout | `#workout` | Nike Pegasus Plus 2, Flash Crimson, IM2541-600, $170 at Nike | `assets/gallery/workout/` (6 angles, including top-down) |
-| 3. Clean White | `#clean-white` | Magnanni Elonso Cap Toe, white, $229.97 at Nordstrom Rack (shop link must stay Rack) | `assets/gallery/clean-white/01-side.jpg` only; no top-down was available |
+| 3. Clean White | `#clean-white` | Good Man Brand Legend London, White/Dark Vachetta, $178 (was $238) at Good Man Brand | `assets/gallery/clean-white/` (5 angles, top-down is `02-top.jpg`); previous pick Magnanni Elonso is a backup thumb, and Magnanni links stay on Nordstrom Rack |
 | 4. Dress | `#dress` | Wolf & Shepherd Capital Oxford, Whiskey / Brown, $225 at Wolf & Shepherd | `assets/gallery/dress/` (6 angles, including top-down); backup thumb is the Amberjack Regent in Chestnut, $200 (was $250) |
 | 5. Boot | `#boot` | Shoe the Bear Dev Suede Chelsea, Tobacco (no longer sold) | `assets/gallery/boot/` (5 angles; `02-top.jpg` is a high shaft angle, not a true pair overhead) |
 | 6. Wildcard | `#wildcard` | On Cloudtilt Arc, Alloy/Ivory, $180 at On | `assets/gallery/wildcard/` (5 angles, including top-down) |
